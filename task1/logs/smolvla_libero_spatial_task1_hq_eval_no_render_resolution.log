@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "/home/harun/miniforge3/envs/lerobot/bin/lerobot-eval", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/harun/embodied_ai_case/lerobot/src/lerobot/scripts/lerobot_eval.py", line 1089, in main
+    eval_main()
+  File "/home/harun/embodied_ai_case/lerobot/src/lerobot/configs/parser.py", line 315, in wrapper_inner
+    cfg = draccus.parse(
+          ^^^^^^^^^^^^^^
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/argparsing.py", line 211, in parse
+    return parser.parse_args(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/argparsing.py", line 102, in parse_args
+    args, _ = self.parse_known_args(args, namespace, is_parse_args=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/argparsing.py", line 136, in parse_known_args
+    parsed_t = self._postprocessing(parsed_args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/argparsing.py", line 180, in _postprocessing
+    cfg = decoding.decode(self.config_class, deflat_d)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/parsers/registry_utils.py", line 78, in wrapper
+    return base_func(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/parsers/decoding.py", line 48, in decode
+    return get_decoding_fn(cls)(raw_value, ())  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/parsers/decoding.py", line 135, in decode_dataclass
+    raise e
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/parsers/decoding.py", line 133, in decode_dataclass
+    field_value = get_decoding_fn(field_type)(raw_value, (*path, name))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/parsers/decoding.py", line 201, in decode_choice_class
+    return decode_dataclass(subcls, raw_value, path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/draccus/parsers/decoding.py", line 149, in decode_dataclass
+    raise DecodingError(path, f"The fields {formatted_keys} are not valid for {stringify_type(cls)}")
+draccus.utils.DecodingError: `env`: The fields `visualization_width`, `visualization_height` are not valid for LiberoEnv

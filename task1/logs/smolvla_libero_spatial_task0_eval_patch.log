@@ -1,0 +1,175 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING 2026-07-04 13:02:27 ls/_http.py:951 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING 2026-07-04 13:02:27 figs/eval.py:69 No job name provided, using 'libero_smolvla' as job name.
+INFO 2026-07-04 13:02:27 bot_eval.py:727 {'env': {'camera_name': 'agentview_image,robot0_eye_in_hand_image',
+         'camera_name_mapping': None,
+         'control_mode': 'relative',
+         'disable_env_checker': True,
+         'episode_length': None,
+         'features': {'action': {'shape': (7,),
+                                 'type': <FeatureType.ACTION: 'ACTION'>},
+                      'pixels/agentview_image': {'shape': (360, 360, 3),
+                                                 'type': <FeatureType.VISUAL: 'VISUAL'>},
+                      'pixels/robot0_eye_in_hand_image': {'shape': (360,
+                                                                    360,
+                                                                    3),
+                                                          'type': <FeatureType.VISUAL: 'VISUAL'>},
+                      'robot_state/eef/mat': {'shape': (3, 3),
+                                              'type': <FeatureType.STATE: 'STATE'>},
+                      'robot_state/eef/pos': {'shape': (3,),
+                                              'type': <FeatureType.STATE: 'STATE'>},
+                      'robot_state/eef/quat': {'shape': (4,),
+                                               'type': <FeatureType.STATE: 'STATE'>},
+                      'robot_state/gripper/qpos': {'shape': (2,),
+                                                   'type': <FeatureType.STATE: 'STATE'>},
+                      'robot_state/gripper/qvel': {'shape': (2,),
+                                                   'type': <FeatureType.STATE: 'STATE'>},
+                      'robot_state/joints/pos': {'shape': (7,),
+                                                 'type': <FeatureType.STATE: 'STATE'>},
+                      'robot_state/joints/vel': {'shape': (7,),
+                                                 'type': <FeatureType.STATE: 'STATE'>}},
+         'features_map': {'action': 'action',
+                          'pixels/agentview_image': 'observation.images.image',
+                          'pixels/robot0_eye_in_hand_image': 'observation.images.image2',
+                          'robot_state/eef/mat': 'observation.state.eef_mat',
+                          'robot_state/eef/pos': 'observation.state.eef_pos',
+                          'robot_state/eef/quat': 'observation.state.eef_quat',
+                          'robot_state/gripper/qpos': 'observation.state.gripper_qpos',
+                          'robot_state/gripper/qvel': 'observation.state.gripper_qvel',
+                          'robot_state/joints/pos': 'observation.state.joint_pos',
+                          'robot_state/joints/vel': 'observation.state.joint_vel'},
+         'fps': 30,
+         'init_states': True,
+         'is_libero_plus': False,
+         'max_parallel_tasks': 1,
+         'obs_type': 'pixels_agent_pos',
+         'observation_height': 360,
+         'observation_width': 360,
+         'render_mode': 'rgb_array',
+         'task': 'libero_spatial',
+         'task_ids': [0]},
+ 'eval': {'batch_size': 1,
+          'n_episodes': 1,
+          'recording': False,
+          'recording_private': False,
+          'recording_repo_id': None,
+          'use_async_envs': True},
+ 'job_name': 'libero_smolvla',
+ 'output_dir': PosixPath('outputs/eval/2026-07-04/13-02-27_libero_smolvla'),
+ 'policy': {'adapt_to_pi_aloha': False,
+            'add_image_special_tokens': False,
+            'attention_mode': 'cross_attn',
+            'chunk_size': 50,
+            'compile_mode': 'max-autotune',
+            'compile_model': False,
+            'device': 'cuda',
+            'empty_cameras': 1,
+            'expert_width_multiplier': 0.75,
+            'freeze_vision_encoder': False,
+            'input_features': {'observation.images.camera1': {'shape': (3,
+                                                                        256,
+                                                                        256),
+                                                              'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.images.camera2': {'shape': (3,
+                                                                        256,
+                                                                        256),
+                                                              'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.images.camera3': {'shape': (3,
+                                                                        256,
+                                                                        256),
+                                                              'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.state': {'shape': (6,),
+                                                     'type': <FeatureType.STATE: 'STATE'>}},
+            'license': None,
+            'load_vlm_weights': True,
+            'max_action_dim': 32,
+            'max_period': 4.0,
+            'max_state_dim': 32,
+            'min_period': 0.004,
+            'n_action_steps': 50,
+            'n_obs_steps': 1,
+            'normalization_mapping': {'ACTION': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'STATE': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'VISUAL': <NormalizationMode.IDENTITY: 'IDENTITY'>},
+            'num_expert_layers': 0,
+            'num_steps': 10,
+            'num_vlm_layers': 16,
+            'optimizer_betas': (0.9, 0.95),
+            'optimizer_eps': 1e-08,
+            'optimizer_grad_clip_norm': 10.0,
+            'optimizer_lr': 0.0001,
+            'optimizer_weight_decay': 1e-10,
+            'output_features': {'action': {'shape': (7,),
+                                           'type': <FeatureType.ACTION: 'ACTION'>}},
+            'pad_language_to': 'max_length',
+            'prefix_length': 0,
+            'pretrained_path': PosixPath('lerobot/smolvla_libero'),
+            'pretrained_revision': None,
+            'private': None,
+            'push_to_hub': True,
+            'repo_id': 'pepijn223/smolvla_libero',
+            'resize_imgs_with_padding': (512, 512),
+            'rtc_config': None,
+            'scheduler_decay_lr': 2.5e-06,
+            'scheduler_decay_steps': 25000,
+            'scheduler_warmup_steps': 1000,
+            'self_attn_every_n_layers': 2,
+            'tags': None,
+            'tokenizer_max_length': 48,
+            'train_expert_only': False,
+            'train_state_proj': True,
+            'use_amp': False,
+            'use_cache': True,
+            'use_delta_joint_actions_aloha': False,
+            'use_peft': False,
+            'vlm_model_name': 'HuggingFaceTB/SmolVLM2-500M-Video-Instruct'},
+ 'rename_map': {'observation.images.image': 'observation.images.camera1',
+                'observation.images.image2': 'observation.images.camera2'},
+ 'seed': 1000,
+ 'trust_remote_code': False}
+INFO 2026-07-04 13:02:27 bot_eval.py:736 Output dir: outputs/eval/2026-07-04/13-02-27_libero_smolvla
+INFO 2026-07-04 13:02:27 bot_eval.py:738 Making environment (batch_size=1, async=True).
+INFO 2026-07-04 13:02:27 tesupport.py:24 No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+Traceback (most recent call last):
+  File "/home/harun/miniforge3/envs/lerobot/bin/lerobot-eval", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/harun/embodied_ai_case/lerobot/src/lerobot/scripts/lerobot_eval.py", line 1089, in main
+    eval_main()
+  File "/home/harun/embodied_ai_case/lerobot/src/lerobot/configs/parser.py", line 320, in wrapper_inner
+    response = fn(cfg, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/embodied_ai_case/lerobot/src/lerobot/scripts/lerobot_eval.py", line 739, in eval_main
+    envs = make_env(
+           ^^^^^^^^^
+  File "/home/harun/embodied_ai_case/lerobot/src/lerobot/envs/factory.py", line 122, in make_env
+    return cfg.create_envs(n_envs=n_envs, use_async_envs=use_async_envs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/harun/embodied_ai_case/lerobot/src/lerobot/envs/configs.py", line 421, in create_envs
+    from .libero import create_libero_envs
+  File "/home/harun/embodied_ai_case/lerobot/src/lerobot/envs/libero.py", line 31, in <module>
+    from libero.libero.envs import OffScreenRenderEnv
+  File "/home/harun/embodied_ai_case/LIBERO/libero/libero/envs/__init__.py", line 1, in <module>
+    from .bddl_base_domain import TASK_MAPPING
+  File "/home/harun/embodied_ai_case/LIBERO/libero/libero/envs/bddl_base_domain.py", line 3, in <module>
+    import robosuite.utils.transform_utils as T
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/robosuite/__init__.py", line 14, in <module>
+    from robosuite.environments.manipulation.lift import Lift
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/robosuite/environments/manipulation/lift.py", line 5, in <module>
+    from robosuite.environments.manipulation.single_arm_env import SingleArmEnv
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/robosuite/environments/manipulation/single_arm_env.py", line 3, in <module>
+    from robosuite.environments.manipulation.manipulation_env import ManipulationEnv
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/robosuite/environments/manipulation/manipulation_env.py", line 3, in <module>
+    from robosuite.environments.robot_env import RobotEnv
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/robosuite/environments/robot_env.py", line 7, in <module>
+    from robosuite.controllers import reset_controllers
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/robosuite/controllers/__init__.py", line 1, in <module>
+    from .controller_factory import controller_factory, load_controller_config, reset_controllers, get_pybullet_server
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/robosuite/controllers/controller_factory.py", line 11, in <module>
+    from .joint_pos import JointPositionController
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/robosuite/controllers/joint_pos.py", line 3, in <module>
+    from robosuite.controllers.base_controller import Controller
+  File "/home/harun/miniforge3/envs/lerobot/lib/python3.12/site-packages/robosuite/controllers/base_controller.py", line 158
+    mujoco.mj_fullM(self.sim.model._model, self.sim.data._data, mass_matrix)
+    ^^^^^^
+IndentationError: expected an indented block after 'try' statement on line 156
